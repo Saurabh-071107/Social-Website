@@ -1,0 +1,552 @@
+[
+  {
+    "category": "logos",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/rgipt-logo-1ae2bue_.png",
+    "filename": "rgipt_logo_primary.png",
+    "original_path": "/assets/rgipt-logo-1ae2bue_.png",
+    "title": "RGIPT Primary Logo",
+    "local_path": "assets/images/logos/rgipt_logo_primary.png",
+    "file_size_kb": 991.3,
+    "dimensions": "1678x1965"
+  },
+  {
+    "category": "logos",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/rgipt-logo-2-CpQreP-7.png",
+    "filename": "rgipt_logo_emblem.png",
+    "original_path": "/assets/rgipt-logo-2-CpQreP-7.png",
+    "title": "RGIPT Emblem Logo",
+    "local_path": "assets/images/logos/rgipt_logo_emblem.png",
+    "file_size_kb": 104.57,
+    "dimensions": "294x344"
+  },
+  {
+    "category": "logos",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/social-council-logo-D0OdaDMO.png",
+    "filename": "social_services_council_logo.png",
+    "original_path": "/assets/social-council-logo-D0OdaDMO.png",
+    "title": "Social Services Council Logo",
+    "local_path": "assets/images/logos/social_services_council_logo.png",
+    "file_size_kb": 735.41,
+    "dimensions": "1024x1024"
+  },
+  {
+    "category": "logos",
+    "url": "https://sociothon-nirmaan.vercel.app/favicon.png",
+    "filename": "favicon.png",
+    "original_path": "/favicon.png",
+    "title": "Website Favicon",
+    "local_path": "assets/images/logos/favicon.png",
+    "file_size_kb": 9.17,
+    "dimensions": "64x64"
+  },
+  {
+    "category": "banners_and_hero",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/inauguration-main-hNdJNgD_.jpg",
+    "filename": "inauguration_hc_verma.jpg",
+    "original_path": "/assets/inauguration-main-hNdJNgD_.jpg",
+    "title": "Inauguration Poster Unveiled by Padma Shri Prof. H.C. Verma",
+    "local_path": "assets/images/banners_and_hero/inauguration_hc_verma.jpg",
+    "file_size_kb": 162.81,
+    "dimensions": "1024x682"
+  },
+  {
+    "category": "banners_and_hero",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/hero-globe-DOg-fTZY.jpg",
+    "filename": "hero_globe_background.jpg",
+    "original_path": "/assets/hero-globe-DOg-fTZY.jpg",
+    "title": "Hero Section Glowing Earth Background",
+    "local_path": "assets/images/banners_and_hero/hero_globe_background.jpg",
+    "file_size_kb": 258.66,
+    "dimensions": "1920x1088"
+  },
+  {
+    "category": "sponsors",
+    "url": "https://sociothon-nirmaan.vercel.app/sponsors/csir-india.png",
+    "filename": "sponsor_csir_india.png",
+    "original_path": "/sponsors/csir-india.png",
+    "title": "Council of Scientific and Industrial Research (CSIR) India",
+    "local_path": "assets/images/sponsors/sponsor_csir_india.png",
+    "file_size_kb": 156.27,
+    "dimensions": "1650x1650"
+  },
+  {
+    "category": "sponsors",
+    "url": "https://sociothon-nirmaan.vercel.app/sponsors/punjab-national-bank.jpg",
+    "filename": "sponsor_punjab_national_bank.jpg",
+    "original_path": "/sponsors/punjab-national-bank.jpg",
+    "title": "Punjab National Bank",
+    "local_path": "assets/images/sponsors/sponsor_punjab_national_bank.jpg",
+    "file_size_kb": 249.25,
+    "dimensions": "3969x1612"
+  },
+  {
+    "category": "sponsors",
+    "url": "https://sociothon-nirmaan.vercel.app/sponsors/ieee.png",
+    "filename": "sponsor_ieee.png",
+    "original_path": "/sponsors/ieee.png",
+    "title": "IEEE",
+    "local_path": "assets/images/sponsors/sponsor_ieee.png",
+    "file_size_kb": 133.2,
+    "dimensions": "1863x1048"
+  },
+  {
+    "category": "sponsors",
+    "url": "https://sociothon-nirmaan.vercel.app/sponsors/startupjet.png",
+    "filename": "sponsor_startupjet.png",
+    "original_path": "/sponsors/startupjet.png",
+    "title": "STARTUPJET",
+    "local_path": "assets/images/sponsors/sponsor_startupjet.png",
+    "file_size_kb": 11.25,
+    "dimensions": "192x192"
+  },
+  {
+    "category": "qr_codes",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/payment-qr-C61vHM7p.jpg",
+    "filename": "payment_qr_code.jpg",
+    "original_path": "/assets/payment-qr-C61vHM7p.jpg",
+    "title": "Registration Payment UPI QR Code (RGIPT Student Amenities Fee Account)",
+    "local_path": "assets/images/qr_codes/payment_qr_code.jpg",
+    "file_size_kb": 72.8,
+    "dimensions": "462x612"
+  },
+  {
+    "category": "qr_codes",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/sociothon-qr-DmJ_S9cs.png",
+    "filename": "sociothon_registration_qr.png",
+    "original_path": "/assets/sociothon-qr-DmJ_S9cs.png",
+    "title": "SOCI-O-THON Registration QR Code",
+    "local_path": "assets/images/qr_codes/sociothon_registration_qr.png",
+    "file_size_kb": 48.83,
+    "dimensions": "1024x1024"
+  },
+  {
+    "category": "qr_codes",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/nirmaan-qr-w_A84A2I.png",
+    "filename": "nirmaan_registration_qr.png",
+    "original_path": "/assets/nirmaan-qr-w_A84A2I.png",
+    "title": "NIRMAAN Registration QR Code",
+    "local_path": "assets/images/qr_codes/nirmaan_registration_qr.png",
+    "file_size_kb": 49.13,
+    "dimensions": "1024x1024"
+  },
+  {
+    "category": "qr_codes",
+    "url": "https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https%3A%2F%2Funstop.com%2Fevents%2Fpratibimb-souhardya-26-the-social-festival-of-rgipt-rajiv-gandhi-institute-of-petroleum-technology-rgipt-jais-utt-1764842%3Flb%3D0Usp8895%26utm_medium%3DShare%26utm_source%3DWhatsApp",
+    "filename": "pratibimb_unstop_qr.png",
+    "original_path": "https://api.qrserver.com/...pratibimb",
+    "title": "PRATIBIMB Short-Film Contest Unstop Registration QR Code",
+    "local_path": "assets/images/qr_codes/pratibimb_unstop_qr.png",
+    "file_size_kb": 1.11,
+    "dimensions": "250x250"
+  },
+  {
+    "category": "qr_codes",
+    "url": "https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https%3A%2F%2Funstop.com%2Fevents%2Fdrishtikon-souhardya-26-the-social-festival-of-rgipt-rajiv-gandhi-institute-of-petroleum-technology-rgipt-jais-ut-1764844%3Flb%3D0Usp8895%26utm_medium%3DShare%26utm_source%3DWhatsApp",
+    "filename": "drishtikon_unstop_qr.png",
+    "original_path": "https://api.qrserver.com/...drishtikon",
+    "title": "DRISHTIKON Photography Challenge Unstop Registration QR Code",
+    "local_path": "assets/images/qr_codes/drishtikon_unstop_qr.png",
+    "file_size_kb": 1.1,
+    "dimensions": "250x250"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/harish-hirani-Bwtl5iVi.png",
+    "filename": "prof_harish_hirani.png",
+    "original_path": "/assets/harish-hirani-Bwtl5iVi.png",
+    "title": "Prof. Harish Hirani (Patron, Director RGIPT)",
+    "local_path": "assets/images/patrons_and_speakers/prof_harish_hirani.png",
+    "file_size_kb": 870.34,
+    "dimensions": "1024x768"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/pradeep-kumar-singh-OrUjaLbw.png",
+    "filename": "dr_pradeep_kumar_singh.png",
+    "original_path": "/assets/pradeep-kumar-singh-OrUjaLbw.png",
+    "title": "Dr. Pradeep Kumar Singh (Former Director, CSIR-CIMFR)",
+    "local_path": "assets/images/patrons_and_speakers/dr_pradeep_kumar_singh.png",
+    "file_size_kb": 288.78,
+    "dimensions": "406x518"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/shailendra-kumar-singh-Bu8ra8MQ.png",
+    "filename": "prof_shailendra_kumar_singh.png",
+    "original_path": "/assets/shailendra-kumar-singh-Bu8ra8MQ.png",
+    "title": "Prof. Shailendra Kumar Singh (Former Director IIM Ranchi, Shiv Nadar Univ)",
+    "local_path": "assets/images/patrons_and_speakers/prof_shailendra_kumar_singh.png",
+    "file_size_kb": 382.21,
+    "dimensions": "547x365"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/pk-mishra-B0dbi3Uj.png",
+    "filename": "prof_pk_mishra.png",
+    "original_path": "/assets/pk-mishra-B0dbi3Uj.png",
+    "title": "Prof. P. K. Mishra (Former VC JUT Ranchi & AKTU Lucknow, IIT BHU)",
+    "local_path": "assets/images/patrons_and_speakers/prof_pk_mishra.png",
+    "file_size_kb": 811.64,
+    "dimensions": "960x540"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/dk-singh-CClDYZTd.png",
+    "filename": "prof_dk_singh.png",
+    "original_path": "/assets/dk-singh-CClDYZTd.png",
+    "title": "Prof. D. K. Singh (Vice-Chancellor JUT Ranchi, Former Director BIT Sindri)",
+    "local_path": "assets/images/patrons_and_speakers/prof_dk_singh.png",
+    "file_size_kb": 182.78,
+    "dimensions": "421x475"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/rs-singh-B9rWSxqt.png",
+    "filename": "prof_ram_sharan_singh.png",
+    "original_path": "/assets/rs-singh-B9rWSxqt.png",
+    "title": "Prof. Ram Sharan Singh (Head Chemical Eng & Tech, IIT BHU)",
+    "local_path": "assets/images/patrons_and_speakers/prof_ram_sharan_singh.png",
+    "file_size_kb": 241.64,
+    "dimensions": "400x400"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/ranga-rao-Bi0Xpezm.jpg",
+    "filename": "prof_g_ranga_rao.jpg",
+    "original_path": "/assets/ranga-rao-Bi0Xpezm.jpg",
+    "title": "Prof. G. Ranga Rao (Professor, IIT Madras)",
+    "local_path": "assets/images/patrons_and_speakers/prof_g_ranga_rao.jpg",
+    "file_size_kb": 271.85,
+    "dimensions": "1024x683"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/bineesha-payattati-CvwXaSMr.png",
+    "filename": "prof_bineesha_payattati.png",
+    "original_path": "/assets/bineesha-payattati-CvwXaSMr.png",
+    "title": "Prof. Bineesha Payattati (Environmental Scientist, Material Recycling Assoc. of India)",
+    "local_path": "assets/images/patrons_and_speakers/prof_bineesha_payattati.png",
+    "file_size_kb": 55.96,
+    "dimensions": "200x200"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/rk-mishra-CdxeTEw2.png",
+    "filename": "prof_rk_mishra.png",
+    "original_path": "/assets/rk-mishra-CdxeTEw2.png",
+    "title": "Prof. R. K. Mishra (Dept of Electrical Eng, IIT BHU)",
+    "local_path": "assets/images/patrons_and_speakers/prof_rk_mishra.png",
+    "file_size_kb": 75.14,
+    "dimensions": "207x220"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/santosh-ansumali-BkT2O7xm.png",
+    "filename": "prof_santosh_ansumali.png",
+    "original_path": "/assets/santosh-ansumali-BkT2O7xm.png",
+    "title": "Prof. Santosh Ansumali (JNCASR, Bengaluru)",
+    "local_path": "assets/images/patrons_and_speakers/prof_santosh_ansumali.png",
+    "file_size_kb": 908.91,
+    "dimensions": "1024x1024"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/preetam-singh-rOOZ_sND.png",
+    "filename": "dr_preetam_singh.png",
+    "original_path": "/assets/preetam-singh-rOOZ_sND.png",
+    "title": "Dr. Preetam Singh (Dept of Ceramic Eng, IIT BHU)",
+    "local_path": "assets/images/patrons_and_speakers/dr_preetam_singh.png",
+    "file_size_kb": 88.66,
+    "dimensions": "220x206"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/harish-kumar-C-mfZ1fJ.jpg",
+    "filename": "dr_harish_kumar.jpg",
+    "original_path": "/assets/harish-kumar-C-mfZ1fJ.jpg",
+    "title": "Dr. Harish Kumar (Scientist G, DMSRDE Kanpur)",
+    "local_path": "assets/images/patrons_and_speakers/dr_harish_kumar.jpg",
+    "file_size_kb": 234.9,
+    "dimensions": "1024x958"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/atul-kumar-DN546HBF.png",
+    "filename": "dr_atul_kumar.png",
+    "original_path": "/assets/atul-kumar-DN546HBF.png",
+    "title": "Dr. Atul Kumar (Dept of Electronics Eng, IIT BHU)",
+    "local_path": "assets/images/patrons_and_speakers/dr_atul_kumar.png",
+    "file_size_kb": 84.58,
+    "dimensions": "215x215"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/ashish-bhatnagar-DcF9dGI2.png",
+    "filename": "dr_ashish_bhatnagar.png",
+    "original_path": "/assets/ashish-bhatnagar-DcF9dGI2.png",
+    "title": "Dr. Ashish Bhatnagar (Dept of Physics, JIIT Noida)",
+    "local_path": "assets/images/patrons_and_speakers/dr_ashish_bhatnagar.png",
+    "file_size_kb": 66.58,
+    "dimensions": "200x170"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/yogesh-kumar-BsknoGHz.jpg",
+    "filename": "dr_yogesh_kumar.jpg",
+    "original_path": "/assets/yogesh-kumar-BsknoGHz.jpg",
+    "title": "Dr. Yogesh Kumar (Dept of Mechanical Eng, NIT Patna)",
+    "local_path": "assets/images/patrons_and_speakers/dr_yogesh_kumar.jpg",
+    "file_size_kb": 326.62,
+    "dimensions": "1024x1006"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/manu-kamboj-Dmjz6WNM.png",
+    "filename": "manu_kamboj.png",
+    "original_path": "/assets/manu-kamboj-Dmjz6WNM.png",
+    "title": "Manu Kamboj (National Youth Awardee, Govt of India)",
+    "local_path": "assets/images/patrons_and_speakers/manu_kamboj.png",
+    "file_size_kb": 344.43,
+    "dimensions": "447x447"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/koushik-guha-DtJ-CNse.jpg",
+    "filename": "dr_koushik_guha_biswas.jpg",
+    "original_path": "/assets/koushik-guha-DtJ-CNse.jpg",
+    "title": "Dr. Koushik Guha Biswas (Convener, Dean Student Affairs RGIPT)",
+    "local_path": "assets/images/patrons_and_speakers/dr_koushik_guha_biswas.jpg",
+    "file_size_kb": 388.13,
+    "dimensions": "1024x960"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/arvind-singh-Di1z9Bnf.png",
+    "filename": "dr_arvind_singh.png",
+    "original_path": "/assets/arvind-singh-Di1z9Bnf.png",
+    "title": "Dr. Arvind Singh (Convener, Dept of Chemical & Biochemical Eng RGIPT)",
+    "local_path": "assets/images/patrons_and_speakers/dr_arvind_singh.png",
+    "file_size_kb": 52.38,
+    "dimensions": "200x230"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/vijay-kumar-singh-f-4qwZSS.jpg",
+    "filename": "dr_vijay_kumar_singh.jpg",
+    "original_path": "/assets/vijay-kumar-singh-f-4qwZSS.jpg",
+    "title": "Dr. Vijay Kumar Singh (Co-Convener & Organising Secretary, EEE RGIPT)",
+    "local_path": "assets/images/patrons_and_speakers/dr_vijay_kumar_singh.jpg",
+    "file_size_kb": 392.69,
+    "dimensions": "1024x890"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/malaya-kumar-sahoo-sL3d1Xpv.png",
+    "filename": "dr_malaya_kumar_sahoo.png",
+    "original_path": "/assets/malaya-kumar-sahoo-sL3d1Xpv.png",
+    "title": "Dr. Malaya Kumar Sahoo (Co-Convener & Treasurer, Energy & Human Sciences RGIPT)",
+    "local_path": "assets/images/patrons_and_speakers/dr_malaya_kumar_sahoo.png",
+    "file_size_kb": 99.57,
+    "dimensions": "260x280"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/sajal-agarwal-B9B6cprM.png",
+    "filename": "dr_sajal_agarwal.png",
+    "original_path": "/assets/sajal-agarwal-B9B6cprM.png",
+    "title": "Dr. Sajal Agarwal (Co-Convener SOCI-O-THON, EEE RGIPT)",
+    "local_path": "assets/images/patrons_and_speakers/dr_sajal_agarwal.png",
+    "file_size_kb": 165.6,
+    "dimensions": "260x280"
+  },
+  {
+    "category": "patrons_and_speakers",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/amey-agharkar-DvVh2D5_.png",
+    "filename": "dr_amey_agharkar.png",
+    "original_path": "/assets/amey-agharkar-DvVh2D5_.png",
+    "title": "Dr. Amey N. Agharkar (Co-Convener NIRMAAN, Mechanical Eng RGIPT)",
+    "local_path": "assets/images/patrons_and_speakers/dr_amey_agharkar.png",
+    "file_size_kb": 188.23,
+    "dimensions": "285x347"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/ayodhya-1-C_4jQBNY.jpg",
+    "filename": "ayodhya_1.jpg",
+    "original_path": "/assets/ayodhya-1-C_4jQBNY.jpg",
+    "title": "Ayodhya Destination 1 (Ram Mandir / Heritage)",
+    "local_path": "assets/images/nearby_destinations/ayodhya_1.jpg",
+    "file_size_kb": 230.23,
+    "dimensions": "1024x577"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/ayodhya-2-HbIRb250.jpg",
+    "filename": "ayodhya_2.jpg",
+    "original_path": "/assets/ayodhya-2-HbIRb250.jpg",
+    "title": "Ayodhya Destination 2",
+    "local_path": "assets/images/nearby_destinations/ayodhya_2.jpg",
+    "file_size_kb": 145.28,
+    "dimensions": "1024x576"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/ayodhya-3-D6r1zmD1.jpg",
+    "filename": "ayodhya_3.jpg",
+    "original_path": "/assets/ayodhya-3-D6r1zmD1.jpg",
+    "title": "Ayodhya Destination 3",
+    "local_path": "assets/images/nearby_destinations/ayodhya_3.jpg",
+    "file_size_kb": 140.14,
+    "dimensions": "1024x576"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/ayodhya-4-DU6Hazkw.jpg",
+    "filename": "ayodhya_4.jpg",
+    "original_path": "/assets/ayodhya-4-DU6Hazkw.jpg",
+    "title": "Ayodhya Destination 4",
+    "local_path": "assets/images/nearby_destinations/ayodhya_4.jpg",
+    "file_size_kb": 117.55,
+    "dimensions": "736x414"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/varanasi-1-BvRSQXc3.jpg",
+    "filename": "varanasi_1.jpg",
+    "original_path": "/assets/varanasi-1-BvRSQXc3.jpg",
+    "title": "Varanasi Destination 1 (Ganga Aarti / Ghats)",
+    "local_path": "assets/images/nearby_destinations/varanasi_1.jpg",
+    "file_size_kb": 181.71,
+    "dimensions": "1024x576"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/varanasi-2-DndlptGy.jpg",
+    "filename": "varanasi_2.jpg",
+    "original_path": "/assets/varanasi-2-DndlptGy.jpg",
+    "title": "Varanasi Destination 2",
+    "local_path": "assets/images/nearby_destinations/varanasi_2.jpg",
+    "file_size_kb": 91.03,
+    "dimensions": "736x460"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/varanasi-3-JS-TQxgG.jpg",
+    "filename": "varanasi_3.jpg",
+    "original_path": "/assets/varanasi-3-JS-TQxgG.jpg",
+    "title": "Varanasi Destination 3",
+    "local_path": "assets/images/nearby_destinations/varanasi_3.jpg",
+    "file_size_kb": 99.25,
+    "dimensions": "1024x576"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/varanasi-4-BS33kVOK.jpg",
+    "filename": "varanasi_4.jpg",
+    "original_path": "/assets/varanasi-4-BS33kVOK.jpg",
+    "title": "Varanasi Destination 4",
+    "local_path": "assets/images/nearby_destinations/varanasi_4.jpg",
+    "file_size_kb": 73.76,
+    "dimensions": "736x414"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/prayagraj-1-Dtdt1qJH.jpg",
+    "filename": "prayagraj_1.jpg",
+    "original_path": "/assets/prayagraj-1-Dtdt1qJH.jpg",
+    "title": "Prayagraj Destination 1 (Triveni Sangam)",
+    "local_path": "assets/images/nearby_destinations/prayagraj_1.jpg",
+    "file_size_kb": 107.04,
+    "dimensions": "736x552"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/prayagraj-2-O4RwWYxF.jpg",
+    "filename": "prayagraj_2.jpg",
+    "original_path": "/assets/prayagraj-2-O4RwWYxF.jpg",
+    "title": "Prayagraj Destination 2",
+    "local_path": "assets/images/nearby_destinations/prayagraj_2.jpg",
+    "file_size_kb": 60.28,
+    "dimensions": "650x433"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/prayagraj-3-DfKuWzLL.jpg",
+    "filename": "prayagraj_3.jpg",
+    "original_path": "/assets/prayagraj-3-DfKuWzLL.jpg",
+    "title": "Prayagraj Destination 3",
+    "local_path": "assets/images/nearby_destinations/prayagraj_3.jpg",
+    "file_size_kb": 239.03,
+    "dimensions": "1024x1024"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/prayagraj-4-Ea8DGFQS.jpg",
+    "filename": "prayagraj_4.jpg",
+    "original_path": "/assets/prayagraj-4-Ea8DGFQS.jpg",
+    "title": "Prayagraj Destination 4",
+    "local_path": "assets/images/nearby_destinations/prayagraj_4.jpg",
+    "file_size_kb": 58.8,
+    "dimensions": "736x414"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/lucknow-1-C61JARqs.jpg",
+    "filename": "lucknow_1.jpg",
+    "original_path": "/assets/lucknow-1-C61JARqs.jpg",
+    "title": "Lucknow Destination 1 (Bara Imambara / Rumi Darwaza)",
+    "local_path": "assets/images/nearby_destinations/lucknow_1.jpg",
+    "file_size_kb": 87.57,
+    "dimensions": "1024x576"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/lucknow-2-BSIFEKaC.jpg",
+    "filename": "lucknow_2.jpg",
+    "original_path": "/assets/lucknow-2-BSIFEKaC.jpg",
+    "title": "Lucknow Destination 2",
+    "local_path": "assets/images/nearby_destinations/lucknow_2.jpg",
+    "file_size_kb": 222.74,
+    "dimensions": "1024x576"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/lucknow-3-C49a_5FT.jpg",
+    "filename": "lucknow_3.jpg",
+    "original_path": "/assets/lucknow-3-C49a_5FT.jpg",
+    "title": "Lucknow Destination 3",
+    "local_path": "assets/images/nearby_destinations/lucknow_3.jpg",
+    "file_size_kb": 164.25,
+    "dimensions": "1024x580"
+  },
+  {
+    "category": "nearby_destinations",
+    "url": "https://sociothon-nirmaan.vercel.app/assets/lucknow-4-DJZX4tJu.jpg",
+    "filename": "lucknow_4.jpg",
+    "original_path": "/assets/lucknow-4-DJZX4tJu.jpg",
+    "title": "Lucknow Destination 4",
+    "local_path": "assets/images/nearby_destinations/lucknow_4.jpg",
+    "file_size_kb": 116.13,
+    "dimensions": "960x720"
+  },
+  {
+    "category": "nirmaan_quiz",
+    "url": "https://sociothon-nirmaan.vercel.app/nirmaan/study-room-bg.png",
+    "filename": "study_room_bg.png",
+    "original_path": "/nirmaan/study-room-bg.png",
+    "title": "Nirmaan Daily Quiz Room Background",
+    "local_path": "assets/images/nirmaan_quiz/study_room_bg.png",
+    "file_size_kb": 712.64,
+    "dimensions": "1024x544"
+  },
+  {
+    "category": "nirmaan_quiz",
+    "url": "https://sociothon-nirmaan.vercel.app/nirmaan/study-desk-fg.png",
+    "filename": "study_desk_fg.png",
+    "original_path": "/nirmaan/study-desk-fg.png",
+    "title": "Nirmaan Daily Quiz Desk Foreground",
+    "local_path": "assets/images/nirmaan_quiz/study_desk_fg.png",
+    "file_size_kb": 442.04,
+    "dimensions": "1024x704"
+  }
+]
