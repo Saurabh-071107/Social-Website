@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0b0c16;
+  --foreground: #F4F0E8;
+  
+  /* DREAMS Theme Design Tokens */
+  --dreams-midnight: #111426;
+  --dreams-indigo: #252448;
+  --dreams-violet: #655A86;
+  --dreams-lavender: #B9B1D0;
+  --dreams-ivory: #F4F0E8;
+  --dreams-surface: rgba(25, 24, 46, 0.75);
+  --dreams-border: rgba(185, 177, 208, 0.18);
+  --dreams-border-hover: rgba(185, 177, 208, 0.38);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-dreams-midnight: var(--dreams-midnight);
+  --color-dreams-indigo: var(--dreams-indigo);
+  --color-dreams-violet: var(--dreams-violet);
+  --color-dreams-lavender: var(--dreams-lavender);
+  --color-dreams-ivory: var(--dreams-ivory);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  color-scheme: dark;
+}
+
+/* Enable smooth scrolling for in-page anchors, but NEVER during route transitions */
+html:not(.is-navigating) {
+  scroll-behavior: smooth;
+}
+
+html.is-navigating,
+html.is-navigating * {
+  scroll-behavior: auto !important;
+}
+
+body {
+  background-color: #0b0c16;
+  color: #F4F0E8;
+  overflow-x: clip;
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #655A86;
+  color: #F4F0E8;
+}
+
+/* Accessible focus styling */
+:focus-visible {
+  outline: 2px solid #B9B1D0;
+  outline-offset: 3px;
+}
+
+/* Elegant DREAMS Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111426;
+}
+::-webkit-scrollbar-thumb {
+  background: #39365e;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #655A86;
+}
